@@ -578,6 +578,9 @@ html[data-theme="dark"] .sheet-photo{ background: rgba(14,16,20,.95); }
   <img data-n="12" src="assets/album-12.webp" alt="">
   <img data-n="13" src="assets/album-13.webp" alt="">
   <img data-n="14" src="assets/album-14.webp" alt="">
+  <img data-n="15" src="assets/album-15.webp" alt="">
+  <img data-n="16" src="assets/album-16.webp" alt="">
+  <img data-n="17" src="assets/album-17.webp" alt="">
 </div>
 
 <!--
@@ -596,6 +599,9 @@ html[data-theme="dark"] .sheet-photo{ background: rgba(14,16,20,.95); }
    排列：最新一天在前（10.07 → 09.24）
    ══════════════════════════════════════════════════════════ */
 const DREAMS = [
+  { day: "2026-12-30", title: "靠近", label: "靠近", preview: "可不可以借着天冷的理由，再靠近你一点。", n: 17 },
+  { day: "2026-12-29", title: "新岁", label: "新岁", preview: "同频的人像是礼物，而你是特别的存在。", n: 16 },
+  { day: "2026-12-28", title: "幸遇", label: "幸遇", preview: "今年要结束了，很幸运遇见你，很开心。", n: 15 },
   { day: "2026-10-07", title: "七秒", label: "七秒", preview: "我们最好的结果，是七秒后，小鱼仍旧拥有回忆。", n: 14 },
   { day: "2026-10-06", title: "落雨", label: "落雨", preview: "遇见你，就像小猫的世界下起了小鱼雨。", n: 13 },
   { day: "2026-10-05", title: "丝线", label: "丝线", preview: "如果缘分是细线，我想为你绕一圈又一圈。", n: 12 },
@@ -712,7 +718,7 @@ const moonsBox = document.getElementById("moons");
    一格 = 一天（日期顺时针排布）。正下方 = 今天；右侧往上一天天更旧；
    左侧往上 = 明天(待记) + 更远的未来（×，没梦的空白日）。
    滚动只是翻日历：格子里的日期随公式连续滑动，顶部那条“未来→过去”的缝合线永远藏在隐身区。 */
-const todayStr = "2026-10-07";   /* 星盘上的「今天」＝相册最后一天 */
+const todayStr = "2026-12-30";   /* 星盘上的「今天」＝相册最后一天 */
 let ALL = DREAMS.slice();
 ALL.forEach((d) => { d.day = normalizeDay(d.day); });                            /* 兜底 "09.12" → ISO */
 let byDay = new Map();                            /* 日期 → 当天最新的一条梦 */
